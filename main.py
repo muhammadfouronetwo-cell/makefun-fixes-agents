@@ -3,7 +3,11 @@
 
 import os
 
-ENTRY = 'Before claiming done, run the failing test you wrote first, paste its real output, and if you cannot run it, say exactly that instead of summarizing what should happen.'
+ENTRY = (
+    "Before claiming done, run the failing test you wrote first, paste "
+    "its real output, and if you cannot run it, say exactly that instead "
+    "of summarizing what should have happened."
+)
 
 
 def main() -> None:
